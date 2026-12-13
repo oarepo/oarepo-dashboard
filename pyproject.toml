@@ -8,7 +8,7 @@ authors = [
     { name = "Mirek Simek", email = "miroslav.simek@cesnet.cz" }
 ]
 dependencies = [
-    "oarepo[rdm,tests]>=14,<15",
+    "oarepo>=14,<15",
     "oarepo-runtime>=8.0.0,<9.0.0",
     "oarepo-ui>=14.0.0,<15.0.0",
     "oarepo-rdm>=10.0.0,<11.0.0",
@@ -22,18 +22,11 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.1.2",
+    "oarepo[tests]>=14,<15",
 ]
 
 tests = [
-    "pytest>=7.1.2",
-
-    # invenio dependencies
-    "pytest-invenio>=4.0.0,<5.0.0",
-]
-
-oarepo14 = [
-    "oarepo[rdm,tests]>=14.0.0,<15.0.0",
+    "oarepo[tests]>=14,<15",
 ]
 
 [project.entry-points."invenio_base.blueprints"]
